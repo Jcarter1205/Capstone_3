@@ -9,14 +9,17 @@ How have sales changed over the full period?
 Which product categories perform best?
 How do sales compare across the states in the region?
 Which general audience books, and which authors, sell the most?
-Report Pages
+# Report Pages
 Page	Visualizations
 Page 1	
 Page 2	
 # Key Insights
 Sales trend:
+
 Top category:
+
 Top state:
+
 Best-selling book:
 # Data Preparation
 The data came from an Excel workbook of sales data and a text file of book titles and authors. I used Power Query to clean and shape it into a data model for the report.
